@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"Alle Packages","u":"allpackages-index.html"},{"l":"connect4.model"},{"l":"controller"},{"l":"model"},{"l":"view"}];updateSearchResults();
